@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="8" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-16T20:13:54 IST" name="OpenMRS Test Suite" finished-at="2025-09-16T20:20:42 IST" duration-ms="408459">
+    <groups>
+    </groups>
+    <test started-at="2025-09-16T20:13:54 IST" name="OpenMRS Test Execution" finished-at="2025-09-16T20:20:42 IST" duration-ms="408459">
+      <class name="com.OpenMRS.TestCases.ConfirmPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.OpenMRS.TestCases.ConfirmPageTest@25bc0606]" started-at="2025-09-16T20:15:15 IST" name="setUp" finished-at="2025-09-16T20:15:26 IST" duration-ms="11394" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyStartVisitClick()[pri:0, instance:com.OpenMRS.TestCases.ConfirmPageTest@25bc0606]" started-at="2025-09-16T20:15:26 IST" name="verifyStartVisitClick" finished-at="2025-09-16T20:16:04 IST" duration-ms="37777" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStartVisitClick -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.OpenMRS.TestCases.ConfirmPageTest@25bc0606]" started-at="2025-09-16T20:16:04 IST" name="tearDown" finished-at="2025-09-16T20:16:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.OpenMRS.TestCases.ConfirmPageTest -->
+      <class name="com.OpenMRS.TestCases.PatientDetailsPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.OpenMRS.TestCases.PatientDetailsPageTest@1951b871]" started-at="2025-09-16T20:17:50 IST" name="setUp" finished-at="2025-09-16T20:18:04 IST" duration-ms="13694" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyPatientAttachmentAndVisitFlow()[pri:0, instance:com.OpenMRS.TestCases.PatientDetailsPageTest@1951b871]" started-at="2025-09-16T20:18:04 IST" name="verifyPatientAttachmentAndVisitFlow" finished-at="2025-09-16T20:19:23 IST" duration-ms="78933" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPatientAttachmentAndVisitFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.OpenMRS.TestCases.PatientDetailsPageTest@1951b871]" started-at="2025-09-16T20:19:23 IST" name="tearDown" finished-at="2025-09-16T20:19:23 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.OpenMRS.TestCases.PatientDetailsPageTest -->
+      <class name="com.OpenMRS.TestCases.RegistrationPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.OpenMRS.TestCases.RegistrationPageTest@3d3ba765]" started-at="2025-09-16T20:14:32 IST" name="setUp" finished-at="2025-09-16T20:14:42 IST" duration-ms="9583" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyPatientRegistration()[pri:0, instance:com.OpenMRS.TestCases.RegistrationPageTest@3d3ba765]" started-at="2025-09-16T20:14:42 IST" name="verifyPatientRegistration" finished-at="2025-09-16T20:15:05 IST" duration-ms="23085" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPatientRegistration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.OpenMRS.TestCases.RegistrationPageTest@3d3ba765]" started-at="2025-09-16T20:15:15 IST" name="tearDown" finished-at="2025-09-16T20:15:15 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.OpenMRS.TestCases.RegistrationPageTest -->
+      <class name="com.OpenMRS.TestCases.VisitPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.OpenMRS.TestCases.VisitPageTest@5d1659ea]" started-at="2025-09-16T20:16:04 IST" name="setUp" finished-at="2025-09-16T20:16:12 IST" duration-ms="8362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyClickOnAttachments()[pri:0, instance:com.OpenMRS.TestCases.VisitPageTest@5d1659ea]" started-at="2025-09-16T20:16:12 IST" name="verifyClickOnAttachments" finished-at="2025-09-16T20:16:56 IST" duration-ms="43946" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyClickOnAttachments -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.OpenMRS.TestCases.VisitPageTest@5d1659ea]" started-at="2025-09-16T20:16:57 IST" name="tearDown" finished-at="2025-09-16T20:16:57 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.OpenMRS.TestCases.VisitPageTest -->
+      <class name="com.OpenMRS.TestCases.FindRecordPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.OpenMRS.TestCases.FindRecordPageTest@5c18016b]" started-at="2025-09-16T20:19:23 IST" name="setUp" finished-at="2025-09-16T20:19:32 IST" duration-ms="9126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyPatientDeletedFlow()[pri:0, instance:com.OpenMRS.TestCases.FindRecordPageTest@5c18016b]" started-at="2025-09-16T20:19:32 IST" name="verifyPatientDeletedFlow" finished-at="2025-09-16T20:20:40 IST" duration-ms="67829" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <a href="javascript:delPatient.showDeletePatientCreationDialog('eb283311-8ea3-4e13-bb40-284e1bc6f4f6')" id="org.openmrs.module.coreapps.deletePatient" class="float-left">...</a> is not clickable at point (997, 522). Other element would receive the click: <div id="modal-overlay" class="simplemodal-overlay" style="opacity: 0.8; height: 854px; width: 1265px; position: fixed; left: 0px; top: 0px; z-index: 1001;"></div>
+  (Session info: chrome=139.0.7258.128)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [81061dd6d86c1a4828dc4a2bb4c36cd1, clickElement {id=f.BD2B2A48BEAA18EFBCE8D91ED7976644.d.F20100DB8FFC7C124AC53EACD5CB97D6.e.381}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.128, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\Khalid\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51196}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51196/devtoo..., se:cdpVersion: 139.0.7258.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (81061dd6d86c1a4828dc4a2bb4c36cd1)] -> id: org.openmrs.module.coreapps.deletePatient]
+Session ID: 81061dd6d86c1a4828dc4a2bb4c36cd1]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <a href="javascript:delPatient.showDeletePatientCreationDialog('eb283311-8ea3-4e13-bb40-284e1bc6f4f6')" id="org.openmrs.module.coreapps.deletePatient" class="float-left">...</a> is not clickable at point (997, 522). Other element would receive the click: <div id="modal-overlay" class="simplemodal-overlay" style="opacity: 0.8; height: 854px; width: 1265px; position: fixed; left: 0px; top: 0px; z-index: 1001;"></div>
+  (Session info: chrome=139.0.7258.128)
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [81061dd6d86c1a4828dc4a2bb4c36cd1, clickElement {id=f.BD2B2A48BEAA18EFBCE8D91ED7976644.d.F20100DB8FFC7C124AC53EACD5CB97D6.e.381}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.128, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\Khalid\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51196}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51196/devtoo..., se:cdpVersion: 139.0.7258.128, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (81061dd6d86c1a4828dc4a2bb4c36cd1)] -> id: org.openmrs.module.coreapps.deletePatient]
+Session ID: 81061dd6d86c1a4828dc4a2bb4c36cd1
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at com.OpenMRS.PageObjects.PatientDetailsPage.deletePatient(PatientDetailsPage.java:106)
+at com.OpenMRS.TestCases.FindRecordPageTest.verifyPatientDeletedFlow(FindRecordPageTest.java:109)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPatientDeletedFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.OpenMRS.TestCases.FindRecordPageTest@5c18016b]" started-at="2025-09-16T20:20:42 IST" name="tearDown" finished-at="2025-09-16T20:20:42 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.OpenMRS.TestCases.FindRecordPageTest -->
+      <class name="com.OpenMRS.TestCases.DashboardPageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.OpenMRS.TestCases.DashboardPageTest@784b990c]" started-at="2025-09-16T20:14:11 IST" name="setup" finished-at="2025-09-16T20:14:22 IST" duration-ms="11153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyDashBoard()[pri:0, instance:com.OpenMRS.TestCases.DashboardPageTest@784b990c]" started-at="2025-09-16T20:14:22 IST" name="verifyDashBoard" finished-at="2025-09-16T20:14:32 IST" duration-ms="10325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDashBoard -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.OpenMRS.TestCases.DashboardPageTest@784b990c]" started-at="2025-09-16T20:14:32 IST" name="tearDown" finished-at="2025-09-16T20:14:32 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.OpenMRS.TestCases.DashboardPageTest -->
+      <class name="com.OpenMRS.TestCases.LoginPageTest">
+        <test-method is-config="true" signature="loadConfig()[pri:0, instance:com.OpenMRS.TestCases.LoginPageTest@7096b474]" started-at="2025-09-16T20:13:54 IST" name="loadConfig" finished-at="2025-09-16T20:13:54 IST" duration-ms="59" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loadConfig -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.OpenMRS.TestCases.LoginPageTest@7096b474]" started-at="2025-09-16T20:13:54 IST" name="setup" finished-at="2025-09-16T20:14:04 IST" duration-ms="10119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin()[pri:0, instance:com.OpenMRS.TestCases.LoginPageTest@7096b474]" started-at="2025-09-16T20:14:04 IST" name="verifyLogin" finished-at="2025-09-16T20:14:05 IST" duration-ms="1114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method signature="verifyTitle()[pri:0, instance:com.OpenMRS.TestCases.LoginPageTest@7096b474]" started-at="2025-09-16T20:14:10 IST" name="verifyTitle" finished-at="2025-09-16T20:14:10 IST" duration-ms="31" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.OpenMRS.TestCases.LoginPageTest@7096b474]" started-at="2025-09-16T20:14:11 IST" name="tearDown" finished-at="2025-09-16T20:14:11 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.OpenMRS.TestCases.LoginPageTest -->
+      <class name="com.OpenMRS.TestCases.AttachmentsPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.OpenMRS.TestCases.AttachmentsPageTest@793138bd]" started-at="2025-09-16T20:16:57 IST" name="setUp" finished-at="2025-09-16T20:17:07 IST" duration-ms="9983" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyUploadAttachment()[pri:0, instance:com.OpenMRS.TestCases.AttachmentsPageTest@793138bd]" started-at="2025-09-16T20:17:07 IST" name="verifyUploadAttachment" finished-at="2025-09-16T20:17:50 IST" duration-ms="43193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUploadAttachment -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.OpenMRS.TestCases.AttachmentsPageTest@793138bd]" started-at="2025-09-16T20:17:50 IST" name="tearDown" finished-at="2025-09-16T20:17:50 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.OpenMRS.TestCases.AttachmentsPageTest -->
+    </test> <!-- OpenMRS Test Execution -->
+  </suite> <!-- OpenMRS Test Suite -->
+</testng-results>

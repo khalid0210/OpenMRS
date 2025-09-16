@@ -1,0 +1,143 @@
+2025-09-16 20:13:54 INFO  BaseClass: Config file loaded successfully.
+2025-09-16 20:13:54 INFO  BaseClass: Browser set to: chrome
+2025-09-16 20:13:54 INFO  BaseClass: Application URL: https://demo.openmrs.org/openmrs/login.htm
+2025-09-16 20:13:54 INFO  LoginPageTest: ===== Starting LoginPageTest =====
+2025-09-16 20:13:54 INFO  BaseClass: Launching browser: chrome
+2025-09-16 20:13:58 INFO  BaseClass: Chrome browser launched successfully.
+2025-09-16 20:14:04 INFO  BaseClass: Navigated to: https://demo.openmrs.org/openmrs/login.htm
+2025-09-16 20:14:04 INFO  LoginPageTest: Application launched successfully.
+2025-09-16 20:14:04 INFO  LoginPageTest: ---- Test Started: verifyLogin ----
+2025-09-16 20:14:04 INFO  LoginPageTest: Logging in with username: Admin
+2025-09-16 20:14:05 INFO  LoginPageTest: Login action performed.
+2025-09-16 20:14:05 INFO  LoginPageTest: Clicked on Login button and navigated to Dashboard.
+2025-09-16 20:14:05 INFO  LoginPageTest: ---- Test Finished: verifyLogin ----
+2025-09-16 20:14:10 INFO  LoginPageTest: ---- Test Started: verifyTitle ----
+2025-09-16 20:14:10 INFO  LoginPageTest: Dashboard page title retrieved: Home
+2025-09-16 20:14:10 INFO  LoginPageTest: Dashboard title verification passed.
+2025-09-16 20:14:10 INFO  LoginPageTest: ---- Test Finished: verifyTitle ----
+2025-09-16 20:14:11 INFO  LoginPageTest: ===== Test Completed: LoginPageTest =====
+2025-09-16 20:14:11 INFO  DashboardPageTest: ===== Starting DashboardPageTest =====
+2025-09-16 20:14:11 INFO  BaseClass: Launching browser: chrome
+2025-09-16 20:14:13 INFO  BaseClass: Chrome browser launched successfully.
+2025-09-16 20:14:22 INFO  BaseClass: Navigated to: https://demo.openmrs.org/openmrs/login.htm
+2025-09-16 20:14:22 INFO  DashboardPageTest: Application launched successfully.
+2025-09-16 20:14:22 INFO  DashboardPageTest: ---- Test Started: verifyDashBoard ----
+2025-09-16 20:14:22 INFO  DashboardPageTest: Logging in with username: Admin
+2025-09-16 20:14:23 INFO  DashboardPageTest: Login action performed.
+2025-09-16 20:14:23 INFO  DashboardPageTest: Navigated to Dashboard page.
+2025-09-16 20:14:32 INFO  DashboardPageTest: Navigated to Register Patient page.
+2025-09-16 20:14:32 INFO  DashboardPageTest: ---- Test Finished: verifyDashBoard ----
+2025-09-16 20:14:32 INFO  DashboardPageTest: ===== Test Completed: DashboardPageTest =====
+2025-09-16 20:14:32 INFO  RegistrationPageTest: ===== Starting RegistrationPageTest =====
+2025-09-16 20:14:32 INFO  BaseClass: Launching browser: chrome
+2025-09-16 20:14:35 INFO  BaseClass: Chrome browser launched successfully.
+2025-09-16 20:14:42 INFO  BaseClass: Navigated to: https://demo.openmrs.org/openmrs/login.htm
+2025-09-16 20:14:42 INFO  RegistrationPageTest: Application launched successfully.
+2025-09-16 20:14:42 INFO  RegistrationPageTest: ---- Test Started: verifyPatientRegistration ----
+2025-09-16 20:14:42 INFO  RegistrationPageTest: Logging in with username: Admin
+2025-09-16 20:14:43 INFO  RegistrationPageTest: Login action performed.
+2025-09-16 20:14:46 INFO  RegistrationPageTest: Navigated to Dashboard page.
+2025-09-16 20:14:56 INFO  RegistrationPageTest: Navigated to Register Patient page.
+2025-09-16 20:15:02 INFO  RegistrationPageTest: Entered patient demographics.
+2025-09-16 20:15:04 INFO  RegistrationPageTest: Entered patient contact info.
+2025-09-16 20:15:05 INFO  RegistrationPageTest: Entered patient relationship info.
+2025-09-16 20:15:05 INFO  RegistrationPageTest: Patient registration submitted.
+2025-09-16 20:15:05 INFO  RegistrationPageTest: Page Title After Registration: OpenMRS Electronic Medical Record
+2025-09-16 20:15:05 INFO  RegistrationPageTest: Patient registration verification passed.
+2025-09-16 20:15:05 INFO  RegistrationPageTest: ---- Test Finished: verifyPatientRegistration ----
+2025-09-16 20:15:15 INFO  RegistrationPageTest: ===== Test Completed: RegistrationPageTest =====
+2025-09-16 20:15:15 INFO  ConfirmPageTest: ===== Starting ConfirmPageTest =====
+2025-09-16 20:15:15 INFO  BaseClass: Launching browser: chrome
+2025-09-16 20:15:17 INFO  BaseClass: Chrome browser launched successfully.
+2025-09-16 20:15:26 INFO  BaseClass: Navigated to: https://demo.openmrs.org/openmrs/login.htm
+2025-09-16 20:15:26 INFO  ConfirmPageTest: Application launched successfully.
+2025-09-16 20:15:26 INFO  ConfirmPageTest: ---- Test Started: verifyStartVisitClick ----
+2025-09-16 20:15:26 INFO  ConfirmPageTest: Logging in with username: Admin
+2025-09-16 20:15:27 INFO  ConfirmPageTest: Login successful, navigated to Dashboard.
+2025-09-16 20:15:43 INFO  ConfirmPageTest: Navigated to Register Patient page.
+2025-09-16 20:15:43 INFO  ConfirmPageTest: Entering patient demographics...
+2025-09-16 20:15:52 INFO  ConfirmPageTest: Patient details entered successfully.
+2025-09-16 20:15:53 INFO  ConfirmPageTest: Clicked Submit on registration page.
+2025-09-16 20:16:03 INFO  ConfirmPageTest: Clicked Start Visit.
+2025-09-16 20:16:04 INFO  ConfirmPageTest: Clicked Confirm to start the visit.
+2025-09-16 20:16:04 INFO  ConfirmPageTest: ---- Test Finished: verifyStartVisitClick ----
+2025-09-16 20:16:04 INFO  ConfirmPageTest: ===== Test Completed: ConfirmPageTest =====
+2025-09-16 20:16:04 INFO  VisitPageTest: ===== Starting VisitPageTest =====
+2025-09-16 20:16:04 INFO  BaseClass: Launching browser: chrome
+2025-09-16 20:16:06 INFO  BaseClass: Chrome browser launched successfully.
+2025-09-16 20:16:12 INFO  BaseClass: Navigated to: https://demo.openmrs.org/openmrs/login.htm
+2025-09-16 20:16:12 INFO  VisitPageTest: Application launched successfully.
+2025-09-16 20:16:12 INFO  VisitPageTest: ---- Test Started: verifyClickOnAttachments ----
+2025-09-16 20:16:12 INFO  VisitPageTest: Logging in with username: Admin
+2025-09-16 20:16:13 INFO  VisitPageTest: Login action performed.
+2025-09-16 20:16:13 INFO  VisitPageTest: Navigated to Dashboard page.
+2025-09-16 20:16:25 INFO  VisitPageTest: Navigated to Register Patient page.
+2025-09-16 20:16:31 INFO  VisitPageTest: Entered patient demographics.
+2025-09-16 20:16:32 INFO  VisitPageTest: Entered patient contact info.
+2025-09-16 20:16:33 INFO  VisitPageTest: Entered patient relationship info.
+2025-09-16 20:16:33 INFO  VisitPageTest: Patient registration submitted.
+2025-09-16 20:16:48 INFO  VisitPageTest: Started visit and navigated to Visit page.
+2025-09-16 20:16:56 INFO  VisitPageTest: Navigated to Attachments page.
+2025-09-16 20:16:56 INFO  VisitPageTest: ---- Test Finished: verifyClickOnAttachments ----
+2025-09-16 20:16:57 INFO  VisitPageTest: ===== Test Completed: VisitPageTest =====
+2025-09-16 20:16:57 INFO  AttachmentsPageTest: ===== Starting AttachmentsPageTest =====
+2025-09-16 20:16:57 INFO  BaseClass: Launching browser: chrome
+2025-09-16 20:16:59 INFO  BaseClass: Chrome browser launched successfully.
+2025-09-16 20:17:07 INFO  BaseClass: Navigated to: https://demo.openmrs.org/openmrs/login.htm
+2025-09-16 20:17:07 INFO  AttachmentsPageTest: Application launched successfully.
+2025-09-16 20:17:07 INFO  AttachmentsPageTest: ---- Test Started: verifyUploadAttachment ----
+2025-09-16 20:17:07 INFO  AttachmentsPageTest: Logging in with username: Admin
+2025-09-16 20:17:08 INFO  AttachmentsPageTest: Login successful, navigated to Dashboard.
+2025-09-16 20:17:08 INFO  AttachmentsPageTest: Registering a new patient...
+2025-09-16 20:17:26 INFO  AttachmentsPageTest: Patient details entered successfully.
+2025-09-16 20:17:35 INFO  AttachmentsPageTest: Patient registered and visit started.
+2025-09-16 20:17:43 INFO  AttachmentsPageTest: Navigated to Attachments page.
+2025-09-16 20:17:43 INFO  AttachmentsPageTest: ✅ File exists, proceeding with upload: C:\Users\Khalid\eclipse-workspace\OpenMRS\testData\Screenshot 2024-09-30 120634.png
+2025-09-16 20:17:43 INFO  AttachmentsPageTest: Uploading file: C:\Users\Khalid\eclipse-workspace\OpenMRS\testData\Screenshot 2024-09-30 120634.png
+2025-09-16 20:17:48 INFO  AttachmentsPageTest: File uploaded successfully.
+2025-09-16 20:17:50 INFO  AttachmentsPageTest: Navigated back to Patient Details Page.
+2025-09-16 20:17:50 INFO  AttachmentsPageTest: ---- Test Finished: verifyUploadAttachment ----
+2025-09-16 20:17:50 INFO  AttachmentsPageTest: ===== Test Completed: AttachmentsPageTest =====
+2025-09-16 20:17:50 INFO  PatientDetailsPageTest: ===== Starting PatientDetailsPageTest =====
+2025-09-16 20:17:50 INFO  BaseClass: Launching browser: chrome
+2025-09-16 20:17:52 INFO  BaseClass: Chrome browser launched successfully.
+2025-09-16 20:18:04 INFO  BaseClass: Navigated to: https://demo.openmrs.org/openmrs/login.htm
+2025-09-16 20:18:04 INFO  PatientDetailsPageTest: Application launched successfully.
+2025-09-16 20:18:04 INFO  PatientDetailsPageTest: ---- Test Started: verifyPatientAttachmentAndVisitFlow ----
+2025-09-16 20:18:04 INFO  PatientDetailsPageTest: Logging in with username: Admin
+2025-09-16 20:18:05 INFO  PatientDetailsPageTest: Login action performed.
+2025-09-16 20:18:05 INFO  PatientDetailsPageTest: Navigated to Dashboard page.
+2025-09-16 20:18:25 INFO  PatientDetailsPageTest: Navigated to Register Patient page.
+2025-09-16 20:18:33 INFO  PatientDetailsPageTest: Patient demographic, contact, and relationship info entered.
+2025-09-16 20:18:34 INFO  PatientDetailsPageTest: Patient registration submitted.
+2025-09-16 20:18:43 INFO  PatientDetailsPageTest: Started patient visit.
+2025-09-16 20:18:43 INFO  PatientDetailsPageTest: Confirmed visit and navigated to Visit Page.
+2025-09-16 20:18:54 INFO  PatientDetailsPageTest: Navigated to Attachments page.
+2025-09-16 20:18:54 INFO  PatientDetailsPageTest: File exists, proceeding with upload: C:\Users\Khalid\eclipse-workspace\OpenMRS\testData\Screenshot 2024-09-30 120634.png
+2025-09-16 20:18:58 INFO  PatientDetailsPageTest: Attachment uploaded successfully.
+2025-09-16 20:19:00 INFO  PatientDetailsPageTest: Navigated to Patient Details page.
+2025-09-16 20:19:03 INFO  PatientDetailsPageTest: Attachment verification passed.
+2025-09-16 20:19:03 INFO  PatientDetailsPageTest: Recent visit entry with attachment verified.
+2025-09-16 20:19:19 INFO  PatientDetailsPageTest: Patient visit ended.
+2025-09-16 20:19:23 INFO  PatientDetailsPageTest: Patient record deleted successfully.
+2025-09-16 20:19:23 INFO  PatientDetailsPageTest: ---- Test Finished: verifyPatientAttachmentAndVisitFlow ----
+2025-09-16 20:19:23 INFO  PatientDetailsPageTest: ===== Test Completed: PatientDetailsPageTest =====
+2025-09-16 20:19:23 INFO  FindRecordPageTest: ===== Starting FindRecordPageTest =====
+2025-09-16 20:19:23 INFO  BaseClass: Launching browser: chrome
+2025-09-16 20:19:25 INFO  BaseClass: Chrome browser launched successfully.
+2025-09-16 20:19:32 INFO  BaseClass: Navigated to: https://demo.openmrs.org/openmrs/login.htm
+2025-09-16 20:19:32 INFO  FindRecordPageTest: Application launched successfully.
+2025-09-16 20:19:32 INFO  FindRecordPageTest: ---- Test Started: verifyPatientDeletedFlow ----
+2025-09-16 20:19:32 INFO  FindRecordPageTest: Logging in with username: Admin
+2025-09-16 20:19:33 INFO  FindRecordPageTest: Login action performed.
+2025-09-16 20:19:37 INFO  FindRecordPageTest: Navigated to Dashboard page.
+2025-09-16 20:19:44 INFO  FindRecordPageTest: Navigated to Register Patient page.
+2025-09-16 20:19:53 INFO  FindRecordPageTest: Entered patient details.
+2025-09-16 20:20:04 INFO  FindRecordPageTest: Patient registration and visit started.
+2025-09-16 20:20:12 INFO  FindRecordPageTest: ✅ File exists, proceeding with upload: C:\Users\Khalid\eclipse-workspace\OpenMRS\testData\Screenshot 2024-09-30 120634.png
+2025-09-16 20:20:17 INFO  FindRecordPageTest: Attachment uploaded successfully.
+2025-09-16 20:20:19 INFO  FindRecordPageTest: Navigated to Patient Details page.
+2025-09-16 20:20:23 INFO  FindRecordPageTest: Verified attachment is present.
+2025-09-16 20:20:23 INFO  FindRecordPageTest: Verified recent visit entry with attachment.
+2025-09-16 20:20:39 INFO  FindRecordPageTest: Visit ended successfully.
+2025-09-16 20:20:42 INFO  FindRecordPageTest: ===== Test Completed: FindRecordPageTest =====

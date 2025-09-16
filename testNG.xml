@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="OpenMRS Test Suite" parallel="false">
+
+    <!-- ✅ Add Listeners here -->
+    <listeners>
+        <listener class-name="com.OpenMRS.utilities.TestListener"/>
+    </listeners>
+
+    <test name="OpenMRS Test Execution">
+        <classes>
+            <class name="com.OpenMRS.TestCases.LoginPageTest"/>
+            <class name="com.OpenMRS.TestCases.DashboardPageTest"/>
+            <class name="com.OpenMRS.TestCases.RegistrationPageTest"/>
+            <class name="com.OpenMRS.TestCases.ConfirmPageTest"/>
+            <class name="com.OpenMRS.TestCases.VisitPageTest"/>
+            <class name="com.OpenMRS.TestCases.AttachmentsPageTest"/>
+            <class name="com.OpenMRS.TestCases.PatientDetailsPageTest"/>
+            <class name="com.OpenMRS.TestCases.FindRecordPageTest"/>
+        </classes>
+    </test>
+
+</suite>
